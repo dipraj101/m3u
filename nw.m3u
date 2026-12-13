@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="NicaPlus.ni@HD" tvg-logo="https://tlmas.kift.live/assets/imgs/assets_multistar/nicamas.png" group-title="",Nica+ (720p)
+https://cdn.kift.live/live/nica/index.m3u8
+#EXTINF:-1 tvg-id="Retroclub.ar@HD" tvg-logo="https://i.ibb.co/5ZpmjN4/retroclub.png" group-title="Music",Retroclub (720p)
+https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
+#EXTINF:-1 tvg-id="TelePosadas.ar@HD" tvg-logo="https://i.imgur.com/sfUBb7I.jpeg" group-title="General",Tele Posadas HD (576p)
+https://lbgo.bozztv.com/giatv/giatv-teleposadastv/teleposadastv/playlist.m3u8
+#EXTINF:-1 tvg-id="TelePosadas.ar@SD" tvg-logo="https://i.imgur.com/sfUBb7I.jpeg" group-title="General",Tele Posadas SD (576p)
+https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
